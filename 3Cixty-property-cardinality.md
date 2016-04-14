@@ -1,35 +1,35 @@
-## http://www.w3.org/2003/01/geo/wgs84_pos#Point (295142)
+### http://www.w3.org/2003/01/geo/wgs84_pos#Point (295142)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|295142|100.00%|
 
-### http://www.w3.org/ns/locn#geometry
+* http://www.w3.org/ns/locn#geometry
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|295075|99.98%|
 |2|67|0.02%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#lat
+* http://www.w3.org/2003/01/geo/wgs84_pos#lat
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|295080|99.98%|
 |2|62|0.02%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#long
+* http://www.w3.org/2003/01/geo/wgs84_pos#long
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|295081|99.98%|
 |2|61|0.02%|
 
-## http://ontologydesignpatterns.org/ont/dul/DUL.owl#Place (267637)
+### http://ontologydesignpatterns.org/ont/dul/DUL.owl#Place (267637)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -39,7 +39,7 @@
 |3|4669|1.74%|
 |4|1293|0.48%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -48,7 +48,7 @@
 |3|11|0.00%|
 |4|3|0.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#seeAlso
+* http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -58,7 +58,7 @@
 |4|4|0.00%|
 |6|1|0.00%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -67,21 +67,21 @@
 |3|13|0.00%|
 |4|1|0.00%|
 
-### http://3cixty.com/ontology#minDistanceNearestMetroStation
+* http://3cixty.com/ontology#minDistanceNearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|4311|1.61%|
 |1|192|0.07%|
 
-### http://3cixty.com/ontology#nearestMetroStation
+* http://3cixty.com/ontology#nearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|4311|1.61%|
 |1|192|0.07%|
 
-### http://schema.org/review
+* http://schema.org/review
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -116,7 +116,7 @@
 |36|21|0.01%|
 |34|17|0.01%|
 
-### http://schema.org/url
+* http://schema.org/url
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -131,21 +131,21 @@
 |21|1|0.00%|
 |23|1|0.00%|
 
-### http://linkedevents.org/ontology/poster
+* http://linkedevents.org/ontology/poster
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|122965|45.94%|
 |1|39818|14.88%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|153103|57.21%|
 |1|114460|42.77%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -154,7 +154,7 @@
 |4|38|0.01%|
 |3|11|0.00%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -177,7 +177,7 @@
 |28|2|0.00%|
 |9|1|0.00%|
 
-### http://schema.org/description
+* http://schema.org/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -199,89 +199,89 @@
 |24|1|0.00%|
 |16|1|0.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|153025|57.18%|
 |1|106257|39.70%|
 
-### http://data.ign.fr/def/topo#importance
+* http://data.ign.fr/def/topo#importance
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|38|0.01%|
 
-### http://schema.org/aggregateRating
+* http://schema.org/aggregateRating
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|11388|4.26%|
 |2|7196|2.69%|
 
-### http://geovocab.org/geometry#geometry
+* http://geovocab.org/geometry#geometry
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4836|1.81%|
 
-### http://www.w3.org/2006/vcard/ns#hasAddress
+* http://www.w3.org/2006/vcard/ns#hasAddress
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|209|0.08%|
 
-### http://data.linkedevents.org/def/location#numBikes
+* http://data.linkedevents.org/def/location#numBikes
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|188|0.07%|
 
-### http://data.linkedevents.org/def/location#parkingType
+* http://data.linkedevents.org/def/location#parkingType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|188|0.07%|
 
-### http://schema.org/dateCreated
+* http://schema.org/dateCreated
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|188|0.07%|
 
-### http://schema.org/geo
+* http://schema.org/geo
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4836|1.81%|
 
-### http://schema.org/location
+* http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|152844|57.11%|
 |1|113764|42.51%|
 
-### http://www.w3.org/ns/locn#address
+* http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|5023|1.88%|
 |2|36|0.01%|
 
-### http://schema.org/serviceArea
+* http://schema.org/serviceArea
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|19|0.01%|
 
-### http://purl.org/dc/terms/description
+* http://purl.org/dc/terms/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|96|0.04%|
 
-### http://purl.org/dc/elements/1.1/issued
+* http://purl.org/dc/elements/1.1/issued
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -294,7 +294,7 @@
 |7|10|0.00%|
 |8|4|0.00%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -304,7 +304,7 @@
 |6|623|0.23%|
 |8|5|0.00%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -312,21 +312,21 @@
 |1|6290|2.35%|
 |4|8|0.00%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|153025|57.18%|
 |1|6290|2.35%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|153025|57.18%|
 |1|6290|2.35%|
 
-### http://vocab.org/transit/terms/route
+* http://vocab.org/transit/terms/route
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -339,7 +339,7 @@
 |7|5|0.00%|
 |8|1|0.00%|
 
-### http://schema.org/image
+* http://schema.org/image
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -359,7 +359,7 @@
 |7|85|0.03%|
 |9|77|0.03%|
 
-### http://data.linkedevents.org/def/location#cell
+* http://data.linkedevents.org/def/location#cell
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -367,7 +367,7 @@
 |1|98321|36.74%|
 |4|1|0.00%|
 
-### http://schema.org/telephone
+* http://schema.org/telephone
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -382,14 +382,14 @@
 |9|1|0.00%|
 |10|1|0.00%|
 
-### http://schema.org/openingHours
+* http://schema.org/openingHours
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|13498|5.04%|
 |1|2879|1.08%|
 
-### http://schema.org/email
+* http://schema.org/email
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -405,7 +405,7 @@
 |7|1|0.00%|
 |21|1|0.00%|
 
-### http://schema.org/interactionCount
+* http://schema.org/interactionCount
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -413,29 +413,29 @@
 |1|45653|17.06%|
 |4|23022|8.60%|
 
-### http://schema.org/priceRange
+* http://schema.org/priceRange
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|119|0.04%|
 |1|31|0.01%|
 
-### http://purl.org/dc/elements/1.1/description
+* http://purl.org/dc/elements/1.1/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|166|0.06%|
 |2|36|0.01%|
 
-### http://schema.org/offers
+* http://schema.org/offers
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|9|0.00%|
 
-## http://schema.org/PostalAddress (266608)
+### http://schema.org/PostalAddress (266608)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -443,13 +443,13 @@
 |2|4648|1.74%|
 |3|209|0.08%|
 
-### http://purl.org/dc/terms/title
+* http://purl.org/dc/terms/title
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4857|1.82%|
 
-### http://schema.org/streetAddress
+* http://schema.org/streetAddress
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -457,64 +457,64 @@
 |2|66|0.02%|
 |3|2|0.00%|
 
-### http://www.w3.org/ns/locn#address
+* http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|5059|1.90%|
 
-### http://schema.org/addressCountry
+* http://schema.org/addressCountry
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|195187|73.21%|
 
-### http://schema.org/addressRegion
+* http://schema.org/addressRegion
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|173176|64.96%|
 
-### http://schema.org/postalCode
+* http://schema.org/postalCode
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|184381|69.16%|
 
-### http://schema.org/addressLocality
+* http://schema.org/addressLocality
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|243038|91.16%|
 |2|5|0.00%|
 
-### http://www.w3.org/ns/locn#adminUnitL2
+* http://www.w3.org/ns/locn#adminUnitL2
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|1.74%|
 
-### http://www.w3.org/ns/locn#thoroughfare
+* http://www.w3.org/ns/locn#thoroughfare
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4944|1.85%|
 
-### http://purl.org/dc/elements/1.1/title
+* http://purl.org/dc/elements/1.1/title
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|202|0.08%|
 
-### http://www.w3.org/ns/locn#addressArea
+* http://www.w3.org/ns/locn#addressArea
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|41571|15.59%|
 
-## http://www.w3.org/ns/ma-ont#Image (156090)
+### http://www.w3.org/ns/ma-ont#Image (156090)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -526,7 +526,7 @@
 |36|1|0.00%|
 |25|1|0.00%|
 
-### http://www.w3.org/ns/ma-ont#locator
+* http://www.w3.org/ns/ma-ont#locator
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -538,13 +538,13 @@
 |25|1|0.00%|
 |36|1|0.00%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|71406|45.75%|
 
-### http://purl.org/dc/elements/1.1/issued
+* http://purl.org/dc/elements/1.1/issued
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -552,7 +552,7 @@
 |2|1210|0.78%|
 |3|1|0.00%|
 
-### http://linkedevents.org/ontology/illustrate
+* http://linkedevents.org/ontology/illustrate
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -572,62 +572,62 @@
 |37|1|0.00%|
 |10|1|0.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#seeAlso
+* http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|313|0.20%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|320|0.21%|
 
-### http://purl.org/dc/elements/1.1/description
+* http://purl.org/dc/elements/1.1/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|151|0.10%|
 
-### http://purl.org/dc/elements/1.1/title
+* http://purl.org/dc/elements/1.1/title
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|320|0.21%|
 
-### http://www.w3.org/ns/ma-ont#frameHeight
+* http://www.w3.org/ns/ma-ont#frameHeight
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3924|2.51%|
 
-### http://www.w3.org/ns/ma-ont#frameWidth
+* http://www.w3.org/ns/ma-ont#frameWidth
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3924|2.51%|
 
-### http://rdfs.org/sioc/ns#hasCreator
+* http://rdfs.org/sioc/ns#hasCreator
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|320|0.21%|
 
-### http://xmlns.com/foaf/0.1/thumbnail
+* http://xmlns.com/foaf/0.1/thumbnail
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |9|163|0.10%|
 |6|157|0.10%|
 
-### http://www.w3.org/ns/ma-ont#createDate
+* http://www.w3.org/ns/ma-ont#createDate
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|320|0.21%|
 
-### http://www.w3.org/ns/ma-ont#keyword
+* http://www.w3.org/ns/ma-ont#keyword
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -645,33 +645,33 @@
 |2|3|0.00%|
 |25|2|0.00%|
 
-### http://www.w3.org/ns/ma-ont#uploadDate
+* http://www.w3.org/ns/ma-ont#uploadDate
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|320|0.21%|
 
-## http://schema.org/Review (91308)
+### http://schema.org/Review (91308)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|91308|100.00%|
-
-### http://schema.org/creator
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|91308|100.00%|
 
-### http://schema.org/itemReviewed
+* http://schema.org/creator
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|91308|100.00%|
 
-### http://schema.org/reviewBody
+* http://schema.org/itemReviewed
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|91308|100.00%|
+
+* http://schema.org/reviewBody
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -679,70 +679,70 @@
 |2|17056|18.68%|
 |3|1489|1.63%|
 
-### http://schema.org/reviewRating
+* http://schema.org/reviewRating
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|26633|29.17%|
 
-## http://data.linkedevents.org/def/location#YelpBusiness (87456)
+### http://data.linkedevents.org/def/location#YelpBusiness (87456)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|44590|50.99%|
 |2|42866|49.01%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|87456|100.00%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|87456|100.00%|
 
-### http://3cixty.com/ontology#minDistanceNearestMetroStation
+* http://3cixty.com/ontology#minDistanceNearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|0.04%|
 
-### http://3cixty.com/ontology#nearestMetroStation
+* http://3cixty.com/ontology#nearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|0.04%|
 
-### http://schema.org/review
+* http://schema.org/review
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1932|2.21%|
 
-### http://linkedevents.org/ontology/poster
+* http://linkedevents.org/ontology/poster
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|40573|46.39%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|87456|100.00%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|87456|100.00%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -756,82 +756,82 @@
 |9|3|0.00%|
 |8|3|0.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|87456|100.00%|
 
-### http://schema.org/aggregateRating
+* http://schema.org/aggregateRating
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10682|12.21%|
 
-### http://schema.org/location
+* http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|87456|100.00%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|30070|34.38%|
 |2|12|0.01%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|44630|51.03%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|44630|51.03%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|44630|51.03%|
 
-### http://schema.org/image
+* http://schema.org/image
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|11348|12.98%|
 
-### http://data.linkedevents.org/def/location#cell
+* http://data.linkedevents.org/def/location#cell
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|87456|100.00%|
 
-### http://schema.org/interactionCount
+* http://schema.org/interactionCount
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|87456|100.00%|
 
-### http://schema.org/telephone
+* http://schema.org/telephone
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|84216|96.30%|
 
-## http://www.w3.org/2006/time#Instant (73708)
+### http://www.w3.org/2006/time#Instant (73708)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|73708|100.00%|
 
-### http://www.w3.org/2006/time#inXSDDateTime
+* http://www.w3.org/2006/time#inXSDDateTime
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -839,16 +839,16 @@
 |2|62|0.08%|
 |3|12|0.02%|
 
-## http://data.linkedevents.org/def/location#GooglePlaceBusiness (61417)
+### http://data.linkedevents.org/def/location#GooglePlaceBusiness (61417)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|53453|87.03%|
 |2|7964|12.97%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -857,25 +857,25 @@
 |3|11|0.02%|
 |4|2|0.00%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|61417|100.00%|
 
-### http://3cixty.com/ontology#minDistanceNearestMetroStation
+* http://3cixty.com/ontology#minDistanceNearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2852|4.64%|
 
-### http://3cixty.com/ontology#nearestMetroStation
+* http://3cixty.com/ontology#nearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2852|4.64%|
 
-### http://schema.org/review
+* http://schema.org/review
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -886,19 +886,19 @@
 |4|940|1.53%|
 |6|3|0.00%|
 
-### http://linkedevents.org/ontology/poster
+* http://linkedevents.org/ontology/poster
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|55593|90.52%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|61417|100.00%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -907,7 +907,7 @@
 |3|11|0.02%|
 |4|2|0.00%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -925,25 +925,25 @@
 |12|7|0.01%|
 |14|2|0.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|61417|100.00%|
 
-### http://schema.org/aggregateRating
+* http://schema.org/aggregateRating
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2936|4.78%|
 
-### http://schema.org/location
+* http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|61417|100.00%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -952,25 +952,25 @@
 |3|610|0.99%|
 |4|5|0.01%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|53569|87.22%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|53569|87.22%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|53569|87.22%|
 
-### http://schema.org/image
+* http://schema.org/image
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -985,64 +985,64 @@
 |8|426|0.69%|
 |9|352|0.57%|
 
-### http://data.linkedevents.org/def/location#cell
+* http://data.linkedevents.org/def/location#cell
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|61417|100.00%|
 
-### http://schema.org/telephone
+* http://schema.org/telephone
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|58730|95.62%|
 
-### http://schema.org/openingHours
+* http://schema.org/openingHours
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|14588|23.75%|
 
-### http://schema.org/priceRange
+* http://schema.org/priceRange
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|141|0.23%|
 
-## http://data.linkedevents.org/def/location#FourSquareBusiness (52626)
+### http://data.linkedevents.org/def/location#FourSquareBusiness (52626)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|30667|58.27%|
 |2|21959|41.73%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|52620|99.99%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|52613|99.98%|
 
-### http://3cixty.com/ontology#minDistanceNearestMetroStation
+* http://3cixty.com/ontology#minDistanceNearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|491|0.93%|
 
-### http://3cixty.com/ontology#nearestMetroStation
+* http://3cixty.com/ontology#nearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|491|0.93%|
 
-### http://schema.org/review
+* http://schema.org/review
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1067,25 +1067,25 @@
 |17|72|0.14%|
 |18|58|0.11%|
 
-### http://linkedevents.org/ontology/poster
+* http://linkedevents.org/ontology/poster
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|28419|54.00%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|52626|100.00%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|52626|100.00%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1096,25 +1096,25 @@
 |5|71|0.13%|
 |6|12|0.02%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|52626|100.00%|
 
-### http://schema.org/aggregateRating
+* http://schema.org/aggregateRating
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4529|8.61%|
 
-### http://schema.org/location
+* http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|52626|100.00%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1122,25 +1122,25 @@
 |2|99|0.19%|
 |3|1|0.00%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|30703|58.34%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|30703|58.34%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|30703|58.34%|
 
-### http://schema.org/image
+* http://schema.org/image
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1151,82 +1151,82 @@
 |4|1136|2.16%|
 |5|916|1.74%|
 
-### http://data.linkedevents.org/def/location#cell
+* http://data.linkedevents.org/def/location#cell
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|52626|100.00%|
 
-### http://schema.org/interactionCount
+* http://schema.org/interactionCount
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4529|8.61%|
 
-### http://schema.org/telephone
+* http://schema.org/telephone
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|7229|13.74%|
 
-### http://schema.org/openingHours
+* http://schema.org/openingHours
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1785|3.39%|
 
-## http://data.linkedevents.org/def/location#FacebookBusiness (48270)
+### http://data.linkedevents.org/def/location#FacebookBusiness (48270)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|25248|52.31%|
 |3|23022|47.69%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|48270|100.00%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|48270|100.00%|
 
-### http://3cixty.com/ontology#minDistanceNearestMetroStation
+* http://3cixty.com/ontology#minDistanceNearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|557|1.15%|
 
-### http://3cixty.com/ontology#nearestMetroStation
+* http://3cixty.com/ontology#nearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|557|1.15%|
 
-### http://linkedevents.org/ontology/poster
+* http://linkedevents.org/ontology/poster
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|28080|58.17%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|48270|100.00%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|48270|100.00%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1239,7 +1239,7 @@
 |7|39|0.08%|
 |8|4|0.01%|
 
-### http://schema.org/description
+* http://schema.org/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1247,19 +1247,19 @@
 |3|228|0.47%|
 |1|112|0.23%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|48270|100.00%|
 
-### http://schema.org/location
+* http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|47843|99.12%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1267,79 +1267,79 @@
 |2|608|1.26%|
 |3|12|0.02%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|23190|48.04%|
 |2|8|0.02%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|23198|48.06%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|23198|48.06%|
 
-### http://schema.org/image
+* http://schema.org/image
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|26030|53.93%|
 
-### http://data.linkedevents.org/def/location#cell
+* http://data.linkedevents.org/def/location#cell
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|48270|100.00%|
 
-### http://schema.org/interactionCount
+* http://schema.org/interactionCount
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|48270|100.00%|
 
-### http://schema.org/telephone
+* http://schema.org/telephone
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|29168|60.43%|
 
-## http://schema.org/Person (43170)
+### http://schema.org/Person (43170)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|43170|100.00%|
-
-### http://schema.org/url
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|43170|100.00%|
 
-### http://schema.org/name
+* http://schema.org/url
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|43170|100.00%|
 
-## http://linkedevents.org/ontology/Event (37333)
+* http://schema.org/name
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|43170|100.00%|
+
+### http://linkedevents.org/ontology/Event (37333)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|28207|75.56%|
 |4|9126|24.44%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1347,7 +1347,7 @@
 |2|547|1.47%|
 |4|2|0.01%|
 
-### http://www.w3.org/2000/01/rdf-schema#seeAlso
+* http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1361,7 +1361,7 @@
 |7|1|0.00%|
 |6|1|0.00%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1369,7 +1369,7 @@
 |2|531|1.42%|
 |4|5|0.01%|
 
-### http://purl.org/dc/elements/1.1/description
+* http://purl.org/dc/elements/1.1/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1380,21 +1380,21 @@
 |6|3|0.01%|
 |8|1|0.00%|
 
-### http://3cixty.com/ontology#minDistanceNearestMetroStation
+* http://3cixty.com/ontology#minDistanceNearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|23887|63.98%|
 |2|9126|24.44%|
 
-### http://3cixty.com/ontology#nearestMetroStation
+* http://3cixty.com/ontology#nearestMetroStation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|23887|63.98%|
 |2|9126|24.44%|
 
-### http://linkedevents.org/ontology/poster
+* http://linkedevents.org/ontology/poster
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1402,7 +1402,7 @@
 |2|9136|24.47%|
 |4|2|0.01%|
 
-### http://linkedevents.org/ontology/atPlace
+* http://linkedevents.org/ontology/atPlace
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1410,14 +1410,14 @@
 |2|9281|24.86%|
 |4|3|0.01%|
 
-### http://linkedevents.org/ontology/atTime
+* http://linkedevents.org/ontology/atTime
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|27729|74.27%|
 |2|9125|24.44%|
 
-### http://linkedevents.org/ontology/hasCategory
+* http://linkedevents.org/ontology/hasCategory
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1428,35 +1428,35 @@
 |4|1|0.00%|
 |6|1|0.00%|
 
-### http://linkedevents.org/ontology/inSpace
+* http://linkedevents.org/ontology/inSpace
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|28207|75.56%|
 |2|9126|24.44%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|28207|75.56%|
 |2|9126|24.44%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|8586|23.00%|
 |1|1252|3.35%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|24292|65.07%|
 |2|250|0.67%|
 
-### http://schema.org/description
+* http://schema.org/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1464,7 +1464,7 @@
 |2|1419|3.80%|
 |1|72|0.19%|
 
-### http://purl.org/dc/elements/1.1/issued
+* http://purl.org/dc/elements/1.1/issued
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1472,7 +1472,7 @@
 |2|728|1.95%|
 |6|3|0.01%|
 
-### http://purl.org/dc/elements/1.1/subject
+* http://purl.org/dc/elements/1.1/subject
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1507,21 +1507,21 @@
 |24|1|0.00%|
 |23|1|0.00%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|23874|63.95%|
 |2|9139|24.48%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|23887|63.98%|
 |2|9126|24.44%|
 
-### http://data.linkedevents.org/def/location#cell
+* http://data.linkedevents.org/def/location#cell
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1529,21 +1529,21 @@
 |4|23|0.06%|
 |1|8|0.02%|
 
-### http://purl.org/dc/elements/1.1/title
+* http://purl.org/dc/elements/1.1/title
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|213|0.57%|
 |1|96|0.26%|
 
-### http://schema.org/name
+* http://schema.org/name
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|291|0.78%|
 |1|96|0.26%|
 
-### http://linkedevents.org/ontology/involvedAgent
+* http://linkedevents.org/ontology/involvedAgent
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1556,7 +1556,7 @@
 |7|2|0.01%|
 |14|1|0.00%|
 
-### http://linkedevents.org/ontology/involved
+* http://linkedevents.org/ontology/involved
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1596,14 +1596,14 @@
 |117|1|0.00%|
 |25|1|0.00%|
 
-### http://schema.org/openingHours
+* http://schema.org/openingHours
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|212|0.57%|
 |1|92|0.25%|
 
-### http://schema.org/price
+* http://schema.org/price
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1612,102 +1612,102 @@
 |4|41|0.11%|
 |6|2|0.01%|
 
-## http://schema.org/Duration (16681)
+### http://schema.org/Duration (16681)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|16681|100.00%|
 
-### http://schema.org/description
+* http://schema.org/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|16676|99.97%|
 |2|5|0.03%|
 
-## http://www.w3.org/2006/time#Interval (12298)
+### http://www.w3.org/2006/time#Interval (12298)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|12298|100.00%|
-
-### http://www.w3.org/2006/time#hasBeginning
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|12298|100.00%|
 
-### http://www.w3.org/2006/time#hasEnd
+* http://www.w3.org/2006/time#hasBeginning
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|12298|100.00%|
 
-## http://purl.org/linked-data/cube#Observation (10056)
+* http://www.w3.org/2006/time#hasEnd
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|12298|100.00%|
+
+### http://purl.org/linked-data/cube#Observation (10056)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10056|100.00%|
 
-### http://3cixty.com/ontology#origin
+* http://3cixty.com/ontology#origin
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10056|100.00%|
 
-### http://3cixty.com/ontology#destination
+* http://3cixty.com/ontology#destination
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10056|100.00%|
 
-### http://3cixty.com/ontology#travelTime
+* http://3cixty.com/ontology#travelTime
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10056|100.00%|
 
-## http://www.opengis.net/ont/sf#Point (10000)
+### http://www.opengis.net/ont/sf#Point (10000)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|10000|100.00%|
-
-### http://www.w3.org/ns/locn#geometry
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10000|100.00%|
 
-## http://data.linkedevents.org/def/location#Cell (10000)
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/ns/locn#geometry
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10000|100.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+### http://data.linkedevents.org/def/location#Cell (10000)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10000|100.00%|
 
-### http://data.ign.fr/def/geometrie#centroid
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10000|100.00%|
 
-### http://www.opengis.net/ont/geosparql#sfTouches
+* http://data.ign.fr/def/geometrie#centroid
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|10000|100.00%|
+
+* http://www.opengis.net/ont/geosparql#sfTouches
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1715,172 +1715,172 @@
 |5|392|3.92%|
 |3|4|0.04%|
 
-## http://www.opengis.net/ont/sf#Polygon (10000)
+### http://www.opengis.net/ont/sf#Polygon (10000)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|10000|100.00%|
-
-### http://www.w3.org/ns/locn#geometry
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10000|100.00%|
 
-## http://vocab.org/transit/terms/ServiceStop (9513)
+* http://www.w3.org/ns/locn#geometry
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|10000|100.00%|
+
+### http://vocab.org/transit/terms/ServiceStop (9513)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|9513|100.00%|
 
-### http://vocab.org/transit/terms/sequence
+* http://vocab.org/transit/terms/sequence
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|9513|100.00%|
 
-### http://vocab.org/transit/terms/service
+* http://vocab.org/transit/terms/service
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|9513|100.00%|
 
-### http://vocab.org/transit/terms/stop
+* http://vocab.org/transit/terms/stop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|9513|100.00%|
 
-## http://purl.org/dc/terms/Location (4857)
+### http://purl.org/dc/terms/Location (4857)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|4648|95.70%|
 |3|209|4.30%|
 
-### http://purl.org/dc/terms/title
+* http://purl.org/dc/terms/title
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4857|100.00%|
 
-### http://schema.org/streetAddress
+* http://schema.org/streetAddress
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4857|100.00%|
 
-### http://www.w3.org/ns/locn#address
+* http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4857|100.00%|
 
-### http://schema.org/addressLocality
+* http://schema.org/addressLocality
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|95.70%|
 
-### http://www.w3.org/ns/locn#adminUnitL2
+* http://www.w3.org/ns/locn#adminUnitL2
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|95.70%|
 
-## http://vocab.org/transit/terms/Stop (4648)
+### http://vocab.org/transit/terms/Stop (4648)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|4648|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://geovocab.org/geometry#geometry
+* http://geovocab.org/geometry#geometry
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://schema.org/geo
+* http://schema.org/geo
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://schema.org/location
+* http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://www.w3.org/ns/locn#address
+* http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4644|99.91%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4644|99.91%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4644|99.91%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4644|99.91%|
 
-### http://vocab.org/transit/terms/route
+* http://vocab.org/transit/terms/route
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1893,93 +1893,93 @@
 |7|4|0.09%|
 |8|1|0.02%|
 
-## http://transport.data.gov.uk/def/naptan/BusStop (4648)
+### http://transport.data.gov.uk/def/naptan/BusStop (4648)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|4648|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://geovocab.org/geometry#geometry
+* http://geovocab.org/geometry#geometry
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://schema.org/geo
+* http://schema.org/geo
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://schema.org/location
+* http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://www.w3.org/ns/locn#address
+* http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4648|100.00%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4644|99.91%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4644|99.91%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4644|99.91%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4644|99.91%|
 
-### http://vocab.org/transit/terms/route
+* http://vocab.org/transit/terms/route
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -1992,16 +1992,16 @@
 |7|4|0.09%|
 |8|1|0.02%|
 
-## http://www.w3.org/2004/02/skos/core#Concept (3376)
+### http://www.w3.org/2004/02/skos/core#Concept (3376)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3367|99.73%|
 |4|9|0.27%|
 
-### http://www.w3.org/2004/02/skos/core#broader
+* http://www.w3.org/2004/02/skos/core#broader
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2009,28 +2009,28 @@
 |2|24|0.71%|
 |3|1|0.03%|
 
-### http://www.w3.org/2004/02/skos/core#inScheme
+* http://www.w3.org/2004/02/skos/core#inScheme
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3355|99.38%|
 |2|9|0.27%|
 
-### http://www.w3.org/2004/02/skos/core#prefLabel
+* http://www.w3.org/2004/02/skos/core#prefLabel
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3348|99.17%|
 |2|16|0.47%|
 
-### http://www.w3.org/2004/02/skos/core#notation
+* http://www.w3.org/2004/02/skos/core#notation
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2881|85.34%|
 |2|3|0.09%|
 
-### http://www.w3.org/2004/02/skos/core#altLabel
+* http://www.w3.org/2004/02/skos/core#altLabel
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2048,21 +2048,21 @@
 |8|1|0.03%|
 |23|1|0.03%|
 
-## http://xmlns.com/foaf/0.1/Agent (1002)
+### http://xmlns.com/foaf/0.1/Agent (1002)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|1002|100.00%|
-
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1002|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#seeAlso
+* http://www.w3.org/2000/01/rdf-schema#label
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|1002|100.00%|
+
+* http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2077,7 +2077,7 @@
 |9|1|0.10%|
 |8|1|0.10%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2092,26 +2092,26 @@
 |9|1|0.10%|
 |8|1|0.10%|
 
-### http://purl.org/dc/elements/1.1/description
+* http://purl.org/dc/elements/1.1/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|759|75.75%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|976|97.41%|
 
-### http://purl.org/dc/elements/1.1/issued
+* http://purl.org/dc/elements/1.1/issued
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|954|95.21%|
 |2|22|2.20%|
 
-### http://purl.org/dc/elements/1.1/subject
+* http://purl.org/dc/elements/1.1/subject
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2144,7 +2144,7 @@
 |15|1|0.10%|
 |25|1|0.10%|
 
-### http://xmlns.com/foaf/0.1/depiction
+* http://xmlns.com/foaf/0.1/depiction
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2165,7 +2165,7 @@
 |21|1|0.10%|
 |33|1|0.10%|
 
-### http://xmlns.com/foaf/0.1/topic_interest
+* http://xmlns.com/foaf/0.1/topic_interest
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2175,204 +2175,204 @@
 |1|21|2.10%|
 |5|1|0.10%|
 
-## http://rdfs.org/sioc/ns#UserAccount (971)
+### http://rdfs.org/sioc/ns#UserAccount (971)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|971|100.00%|
-
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|971|100.00%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|971|100.00%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|971|100.00%|
 
-### http://purl.org/dc/elements/1.1/issued
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|971|100.00%|
 
-### http://rdfs.org/sioc/ns#account_of
+* http://purl.org/dc/elements/1.1/issued
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|971|100.00%|
 
-## http://xmlns.com/foaf/0.1/Person (937)
+* http://rdfs.org/sioc/ns#account_of
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|971|100.00%|
+
+### http://xmlns.com/foaf/0.1/Person (937)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|937|100.00%|
 
-### http://xmlns.com/foaf/0.1/name
+* http://xmlns.com/foaf/0.1/name
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|677|72.25%|
 
-### http://xmlns.com/foaf/0.1/depiction
+* http://xmlns.com/foaf/0.1/depiction
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|927|98.93%|
 
-## http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement (816)
+### http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement (816)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|816|100.00%|
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|816|100.00%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#object
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|816|100.00%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|816|100.00%|
 
-## http://xmlns.com/foaf/spec/Agent (594)
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|816|100.00%|
+
+### http://xmlns.com/foaf/spec/Agent (594)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|594|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|594|100.00%|
 
-### http://schema.org/name
+* http://schema.org/name
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|592|99.66%|
 
-## http://www.opengis.net/ont/sf#LineString (429)
+### http://www.opengis.net/ont/sf#LineString (429)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|429|100.00%|
-
-### http://www.w3.org/ns/locn#geometry
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|429|100.00%|
 
-## http://vocab.org/transit/terms/BusRoute (392)
+* http://www.w3.org/ns/locn#geometry
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|429|100.00%|
+
+### http://vocab.org/transit/terms/BusRoute (392)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|392|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|392|100.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|392|100.00%|
 
-### http://vocab.org/transit/terms/routeService
+* http://vocab.org/transit/terms/routeService
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|392|100.00%|
 
-### http://vocab.org/transit/terms/route
+* http://vocab.org/transit/terms/route
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|392|100.00%|
 
-## http://www.w3.org/ns/locn#address (188)
+### http://www.w3.org/ns/locn#address (188)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|188|100.00%|
 
-### http://purl.org/dc/terms/title
+* http://purl.org/dc/terms/title
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|188|100.00%|
 
-### http://schema.org/streetAddress
+* http://schema.org/streetAddress
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|188|100.00%|
 
-### http://www.w3.org/ns/locn#address
+* http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|188|100.00%|
 
-## http://www.w3.org/1999/02/22-rdf-syntax-ns#Property (147)
+### http://www.w3.org/1999/02/22-rdf-syntax-ns#Property (147)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|147|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#subPropertyOf
+* http://www.w3.org/2000/01/rdf-schema#subPropertyOf
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|40|27.21%|
 |2|1|0.68%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|147|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#domain
+* http://www.w3.org/2000/01/rdf-schema#domain
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2384,243 +2384,243 @@
 |3|2|1.36%|
 |8|1|0.68%|
 
-### http://www.w3.org/2000/01/rdf-schema#range
+* http://www.w3.org/2000/01/rdf-schema#range
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|147|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+* http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.36%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4|2.72%|
 
-### http://www.w3.org/2000/01/rdf-schema#type
+* http://www.w3.org/2000/01/rdf-schema#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.36%|
 
-### http://www.w3.org/2000/01/rdf-schema#isDescribedUsing
+* http://www.w3.org/2000/01/rdf-schema#isDescribedUsing
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.36%|
 
-## http://www.openlinksw.com/schemas/virtrdf#QuadMapFormat (130)
+### http://www.openlinksw.com/schemas/virtrdf#QuadMapFormat (130)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|130|100.00%|
-
-### http://www.openlinksw.com/schemas/virtrdf#qmfName
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|130|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfName
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|130|100.00%|
+
+* http://www.openlinksw.com/schemas/virtrdf#qmfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfLongTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfLongTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|45|34.62%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfSqlvalTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfSqlvalTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|53|40.77%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfBoolTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfBoolTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|42|32.31%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIsrefOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfIsrefOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIsuriOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfIsuriOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIsblankOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfIsblankOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIslitOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfIslitOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmf01uriOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmf01uriOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmf01blankOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmf01blankOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfLongOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfLongOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|45|34.62%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfSqlvalOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfSqlvalOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|53|40.77%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfDatatypeOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfDatatypeOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfLanguageOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfLanguageOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfBoolOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfBoolOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|47|36.15%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIidOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfIidOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|57|43.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfUriOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfUriOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|45|34.62%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfStrsqlvalOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfStrsqlvalOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|53|40.77%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfShortOfTypedsqlvalTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfShortOfTypedsqlvalTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfShortOfSqlvalTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfShortOfSqlvalTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfShortOfLongTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfShortOfLongTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfShortOfUriTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfShortOfUriTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIsBijection
+* http://www.openlinksw.com/schemas/virtrdf#qmfIsBijection
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|47|36.15%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfMapsOnlyNullToNull
+* http://www.openlinksw.com/schemas/virtrdf#qmfMapsOnlyNullToNull
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|40|30.77%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIsStable
+* http://www.openlinksw.com/schemas/virtrdf#qmfIsStable
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|47|36.15%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIsSubformatOfLong
+* http://www.openlinksw.com/schemas/virtrdf#qmfIsSubformatOfLong
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|6.15%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIsSubformatOfLongWhenRef
+* http://www.openlinksw.com/schemas/virtrdf#qmfIsSubformatOfLongWhenRef
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4|3.08%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfCmpFuncName
+* http://www.openlinksw.com/schemas/virtrdf#qmfCmpFuncName
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|39|30.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfTypeminTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfTypeminTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|39|30.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfTypemaxTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfTypemaxTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|39|30.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfColumnCount
+* http://www.openlinksw.com/schemas/virtrdf#qmfColumnCount
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfOkForAnySqlvalue
+* http://www.openlinksw.com/schemas/virtrdf#qmfOkForAnySqlvalue
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|31|23.85%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfValRange-rvrRestrictions
+* http://www.openlinksw.com/schemas/virtrdf#qmfValRange-rvrRestrictions
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2629,210 +2629,210 @@
 |3|15|11.54%|
 |4|10|7.69%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfUriIdOffset
+* http://www.openlinksw.com/schemas/virtrdf#qmfUriIdOffset
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|39|30.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfSuperFormats
+* http://www.openlinksw.com/schemas/virtrdf#qmfSuperFormats
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|98|75.38%|
 
-### http://www.openlinksw.com/schemas/virtrdf#inheritFrom
+* http://www.openlinksw.com/schemas/virtrdf#inheritFrom
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|99|76.15%|
 
-### http://www.openlinksw.com/schemas/virtrdf#noInherit
+* http://www.openlinksw.com/schemas/virtrdf#noInherit
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|54|41.54%|
 |2|1|0.77%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfSparqlEbvTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfSparqlEbvTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|29|22.31%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfSparqlEbvOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfSparqlEbvOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|37|28.46%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfExistingShortOfTypedsqlvalTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfExistingShortOfTypedsqlvalTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfExistingShortOfSqlvalTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfExistingShortOfSqlvalTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfExistingShortOfLongTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfExistingShortOfLongTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfExistingShortOfUriTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfExistingShortOfUriTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIsSubformatOfLongWhenEqToSql
+* http://www.openlinksw.com/schemas/virtrdf#qmfIsSubformatOfLongWhenEqToSql
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfWrapDistinct
+* http://www.openlinksw.com/schemas/virtrdf#qmfWrapDistinct
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfSubFormatForRefs
+* http://www.openlinksw.com/schemas/virtrdf#qmfSubFormatForRefs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfIsnumericOfShortTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfIsnumericOfShortTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|19|14.62%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfShortOfNiceSqlvalTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfShortOfNiceSqlvalTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|6|4.62%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfDtpOfNiceSqlval
+* http://www.openlinksw.com/schemas/virtrdf#qmfDtpOfNiceSqlval
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|6|4.62%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfHasCheapSqlval
+* http://www.openlinksw.com/schemas/virtrdf#qmfHasCheapSqlval
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|22|16.92%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfDatatypeTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfDatatypeTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|1.54%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfLanguageTmpl
+* http://www.openlinksw.com/schemas/virtrdf#qmfLanguageTmpl
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4|3.08%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfValRange-rvrDatatype
+* http://www.openlinksw.com/schemas/virtrdf#qmfValRange-rvrDatatype
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|7|5.38%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfCustomString1
+* http://www.openlinksw.com/schemas/virtrdf#qmfCustomString1
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|12|9.23%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmfValRange-rvrLanguage
+* http://www.openlinksw.com/schemas/virtrdf#qmfValRange-rvrLanguage
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|0.77%|
 
-## http://vocab.org/transit/terms/Station (117)
+### http://vocab.org/transit/terms/Station (117)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|96|82.05%|
 |3|21|17.95%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|116|99.15%|
 |2|1|0.85%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|117|100.00%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|17.95%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|117|100.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|117|100.00%|
 
-### http://purl.org/dc/terms/description
+* http://purl.org/dc/terms/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|96|82.05%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|93|79.49%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|93|79.49%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|93|79.49%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|93|79.49%|
 
-### http://vocab.org/transit/terms/route
+* http://vocab.org/transit/terms/route
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2842,122 +2842,122 @@
 |3|2|1.71%|
 |7|1|0.85%|
 
-## http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMapFormat (98)
+### http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMapFormat (98)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|98|100.00%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#_1
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#_1
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|56|57.14%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#_2
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#_2
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|13|13.27%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#_3
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#_3
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10|10.20%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#_4
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#_4
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|3.06%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#_5
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#_5
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|3.06%|
 
-## http://www.w3.org/2002/07/owl#DatatypeProperty (63)
+### http://www.w3.org/2002/07/owl#DatatypeProperty (63)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|63|100.00%|
-
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|63|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#domain
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|63|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#range
+* http://www.w3.org/2000/01/rdf-schema#domain
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|63|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+* http://www.w3.org/2000/01/rdf-schema#range
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|63|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|63|100.00%|
 
-### http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|63|100.00%|
 
-## http://www.w3.org/2000/01/rdf-schema#Class (42)
+* http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|63|100.00%|
+
+### http://www.w3.org/2000/01/rdf-schema#Class (42)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|38|90.48%|
 |2|4|9.52%|
 
-### http://www.w3.org/2000/01/rdf-schema#subPropertyOf
+* http://www.w3.org/2000/01/rdf-schema#subPropertyOf
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|1|2.38%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|42|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|42|100.00%|
 
-### http://www.w3.org/2002/07/owl#disjointWith
+* http://www.w3.org/2002/07/owl#disjointWith
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|2.38%|
 
-### http://www.w3.org/2000/01/rdf-schema#subClassOf
+* http://www.w3.org/2000/01/rdf-schema#subClassOf
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -2965,139 +2965,139 @@
 |3|6|14.29%|
 |2|2|4.76%|
 
-### http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
+* http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|2.38%|
 
-### http://www.w3.org/2008/05/skos#scopeNote
+* http://www.w3.org/2008/05/skos#scopeNote
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|2.38%|
 
-## http://vocab.org/transit/terms/TramRoute (37)
+### http://vocab.org/transit/terms/TramRoute (37)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|37|100.00%|
-
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|37|100.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|37|100.00%|
 
-### http://vocab.org/transit/terms/routeService
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|37|100.00%|
 
-### http://vocab.org/transit/terms/route
+* http://vocab.org/transit/terms/routeService
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|37|100.00%|
 
-## http://schema.org/AdministrativeArea (36)
+* http://vocab.org/transit/terms/route
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|37|100.00%|
+
+### http://schema.org/AdministrativeArea (36)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|36|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|36|100.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|36|100.00%|
 
-### http://purl.org/dc/terms/identifier
+* http://purl.org/dc/terms/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|36|100.00%|
 
-## http://transport.data.gov.uk/def/naptan/Station (21)
+### http://transport.data.gov.uk/def/naptan/Station (21)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|21|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://purl.org/dc/elements/1.1/identifier
+* http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|15|71.43%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|15|71.43%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|15|71.43%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|15|71.43%|
 
-### http://vocab.org/transit/terms/route
+* http://vocab.org/transit/terms/route
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -3107,180 +3107,180 @@
 |3|2|9.52%|
 |7|1|4.76%|
 
-## http://data.linkedevents.org/def/location#ParkingToRide (21)
+### http://data.linkedevents.org/def/location#ParkingToRide (21)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|21|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://purl.org/dc/elements/1.1/publisher
+* http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://data.linkedevents.org/def/location#businessType
+* http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://www.w3.org/2003/01/geo/wgs84_pos#location
+* http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://www.w3.org/2006/vcard/ns#hasAddress
+* http://www.w3.org/2006/vcard/ns#hasAddress
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://schema.org/location
+* http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://www.w3.org/ns/locn#address
+* http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://schema.org/serviceArea
+* http://schema.org/serviceArea
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|19|90.48%|
 
-### http://data.linkedevents.org/def/location#businessTypeTop
+* http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|20|95.24%|
 
-### http://www.3cixty.com/ontology#descriptionScore
+* http://www.3cixty.com/ontology#descriptionScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|20|95.24%|
 
-### http://www.3cixty.com/ontology#editorialScore
+* http://www.3cixty.com/ontology#editorialScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|20|95.24%|
 
-### http://www.3cixty.com/ontology#posterScore
+* http://www.3cixty.com/ontology#posterScore
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|20|95.24%|
 
-## http://www.w3.org/2006/vcard/ns#Address (21)
+### http://www.w3.org/2006/vcard/ns#Address (21)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|21|100.00%|
 
-### http://purl.org/dc/terms/title
+* http://purl.org/dc/terms/title
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://schema.org/streetAddress
+* http://schema.org/streetAddress
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-### http://www.w3.org/ns/locn#address
+* http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|21|100.00%|
 
-## http://www.w3.org/2002/07/owl#ObjectProperty (13)
+### http://www.w3.org/2002/07/owl#ObjectProperty (13)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|13|100.00%|
-
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|13|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#domain
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|13|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#range
+* http://www.w3.org/2000/01/rdf-schema#domain
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|13|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+* http://www.w3.org/2000/01/rdf-schema#range
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|13|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|13|100.00%|
 
-### http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|13|100.00%|
 
-## http://vocab.org/transit/terms/RailRoute (10)
+* http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|13|100.00%|
+
+### http://vocab.org/transit/terms/RailRoute (10)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|10|100.00%|
 
-### http://schema.org/name
+* http://schema.org/name
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|9|90.00%|
 |2|1|10.00%|
 
-## http://schema.org/Offer (9)
+### http://schema.org/Offer (9)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|9|100.00%|
 
-### http://schema.org/category
+* http://schema.org/category
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
@@ -3291,865 +3291,865 @@
 |7|1|11.11%|
 |8|1|11.11%|
 
-## http://schema.org/Rating (9)
+### http://schema.org/Rating (9)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|9|100.00%|
-
-### http://schema.org/bestRating
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|9|100.00%|
 
-### http://schema.org/ratingValue
+* http://schema.org/bestRating
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|9|100.00%|
 
-### http://schema.org/worstRating
+* http://schema.org/ratingValue
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|9|100.00%|
 
-## http://www.w3.org/2002/07/owl#Class (8)
+* http://schema.org/worstRating
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|9|100.00%|
+
+### http://www.w3.org/2002/07/owl#Class (8)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|7|87.50%|
 |2|1|12.50%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+* http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|7|87.50%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.w3.org/2002/07/owl#disjointWith
+* http://www.w3.org/2002/07/owl#disjointWith
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|12.50%|
 
-### http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
+* http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.w3.org/2008/05/skos#scopeNote
+* http://www.w3.org/2008/05/skos#scopeNote
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|12.50%|
 
-## http://www.openlinksw.com/schemas/virtrdf#QuadMapColumn (8)
+### http://www.openlinksw.com/schemas/virtrdf#QuadMapColumn (8)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|8|100.00%|
-
-### http://www.openlinksw.com/schemas/virtrdf#qmvcAlias
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvcColumnName
+* http://www.openlinksw.com/schemas/virtrdf#qmvcAlias
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-## http://www.openlinksw.com/schemas/virtrdf#QuadMapValue (8)
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.openlinksw.com/schemas/virtrdf#qmvcColumnName
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvTableName
+### http://www.openlinksw.com/schemas/virtrdf#QuadMapValue (8)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvATables
+* http://www.openlinksw.com/schemas/virtrdf#qmvTableName
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvColumns
+* http://www.openlinksw.com/schemas/virtrdf#qmvATables
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvFormat
+* http://www.openlinksw.com/schemas/virtrdf#qmvColumns
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvColumnsFormKey
+* http://www.openlinksw.com/schemas/virtrdf#qmvFormat
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvFText
+* http://www.openlinksw.com/schemas/virtrdf#qmvColumnsFormKey
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|8|100.00%|
+
+* http://www.openlinksw.com/schemas/virtrdf#qmvFText
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|25.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvGeo
+* http://www.openlinksw.com/schemas/virtrdf#qmvGeo
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|25.00%|
 
-## http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMapColumn (8)
+### http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMapColumn (8)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|8|100.00%|
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#_1
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|8|100.00%|
 
-## http://www.w3.org/2002/07/owl#inverseFunctionalProperty (4)
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#_1
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|8|100.00%|
+
+### http://www.w3.org/2002/07/owl#inverseFunctionalProperty (4)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4|100.00%|
 
-## http://vocab.org/transit/terms/SubwayRoute (4)
+### http://vocab.org/transit/terms/SubwayRoute (4)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|4|100.00%|
-
-## http://www.openlinksw.com/schemas/virtrdf#QuadMapFText (4)
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvftColumnName
+### http://www.openlinksw.com/schemas/virtrdf#QuadMapFText (4)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|4|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvftXmlIndex
+* http://www.openlinksw.com/schemas/virtrdf#qmvftColumnName
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|4|100.00%|
+
+* http://www.openlinksw.com/schemas/virtrdf#qmvftXmlIndex
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|75.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvftAlias
+* http://www.openlinksw.com/schemas/virtrdf#qmvftAlias
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|50.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvftConds
+* http://www.openlinksw.com/schemas/virtrdf#qmvftConds
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|50.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvftTableName
+* http://www.openlinksw.com/schemas/virtrdf#qmvftTableName
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|50.00%|
 
-## http://www.openlinksw.com/schemas/virtrdf#QuadStorage (3)
+### http://www.openlinksw.com/schemas/virtrdf#QuadStorage (3)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qsUserMaps
+* http://www.openlinksw.com/schemas/virtrdf#qsUserMaps
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qsDefaultMap
+* http://www.openlinksw.com/schemas/virtrdf#qsDefaultMap
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|66.67%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qsMatchingFlags
+* http://www.openlinksw.com/schemas/virtrdf#qsMatchingFlags
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|66.67%|
 
-## http://purl.org/goodrelations/v1#Offering (3)
+### http://purl.org/goodrelations/v1#Offering (3)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|3|100.00%|
-
-### http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#seeAlso
+* http://www.w3.org/2000/01/rdf-schema#comment
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|3|100.00%|
+
+* http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|33.33%|
 
-### http://purl.org/goodrelations/v1#availableAtOrFrom
+* http://purl.org/goodrelations/v1#availableAtOrFrom
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://purl.org/goodrelations/v1#includes
+* http://purl.org/goodrelations/v1#includes
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|1|33.33%|
 
-### http://purl.org/goodrelations/v1#hasPriceSpecification
+* http://purl.org/goodrelations/v1#hasPriceSpecification
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|33.33%|
 
-### http://purl.org/goodrelations/v1#includesObject
+* http://purl.org/goodrelations/v1#includesObject
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://purl.org/goodrelations/v1#hasBusinessFunction
+* http://purl.org/goodrelations/v1#hasBusinessFunction
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|3|100.00%|
 
-### http://purl.org/goodrelations/v1#validFrom
+* http://purl.org/goodrelations/v1#validFrom
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://purl.org/goodrelations/v1#validThrough
+* http://purl.org/goodrelations/v1#validThrough
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://purl.org/goodrelations/v1#eligibleRegions
+* http://purl.org/goodrelations/v1#eligibleRegions
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |246|3|100.00%|
 
-### http://purl.org/goodrelations/v1#eligibleCustomerTypes
+* http://purl.org/goodrelations/v1#eligibleCustomerTypes
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|3|100.00%|
 
-### http://purl.org/goodrelations/v1#acceptedPaymentMethods
+* http://purl.org/goodrelations/v1#acceptedPaymentMethods
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |6|3|100.00%|
 
-### http://purl.org/goodrelations/v1#availableDeliveryMethods
+* http://purl.org/goodrelations/v1#availableDeliveryMethods
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-## http://purl.org/goodrelations/v1#ProductOrServicesSomeInstancesPlaceholder (3)
+### http://purl.org/goodrelations/v1#ProductOrServicesSomeInstancesPlaceholder (3)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|3|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#seeAlso
+* http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|33.33%|
 
-## http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMap (3)
+### http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMap (3)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|3|100.00%|
-
-## http://www.w3.org/2002/07/owl#InverseFunctionalProperty (3)
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#subPropertyOf
+### http://www.w3.org/2002/07/owl#InverseFunctionalProperty (3)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-## http://www.w3.org/2002/07/owl#Ontology (3)
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/2000/01/rdf-schema#subPropertyOf
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#version
+### http://www.w3.org/2002/07/owl#Ontology (3)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|3|100.00%|
+
+* http://www.openlinksw.com/schemas/virtrdf#version
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|33.33%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|33.33%|
 
-### http://www.w3.org/2002/07/owl#imports
+* http://www.w3.org/2002/07/owl#imports
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|33.33%|
 
-### http://www.w3.org/2002/07/owl#versionInfo
+* http://www.w3.org/2002/07/owl#versionInfo
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|66.67%|
 
-### http://purl.org/dc/elements/1.1/created
+* http://purl.org/dc/elements/1.1/created
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|66.67%|
 
-### http://purl.org/dc/elements/1.1/description
+* http://purl.org/dc/elements/1.1/description
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|66.67%|
 
-### http://purl.org/dc/elements/1.1/title
+* http://purl.org/dc/elements/1.1/title
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|66.67%|
 
-### http://purl.org/vocab/vann/preferredNamespacePrefix
+* http://purl.org/vocab/vann/preferredNamespacePrefix
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|66.67%|
 
-### http://purl.org/vocab/vann/preferredNamespaceUri
+* http://purl.org/vocab/vann/preferredNamespaceUri
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|66.67%|
 
-### http://xmlns.com/foaf/0.1/maker
+* http://xmlns.com/foaf/0.1/maker
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|66.67%|
 
-### http://www.openlinksw.com/schemas/virtrdf#catName
+* http://www.openlinksw.com/schemas/virtrdf#catName
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|33.33%|
 
-### http://purl.org/goodrelations/v1#BusinessEntity
+* http://purl.org/goodrelations/v1#BusinessEntity
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|33.33%|
 
-## http://purl.org/goodrelations/v1#TypeAndQuantityNode (3)
+### http://purl.org/goodrelations/v1#TypeAndQuantityNode (3)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|3|100.00%|
-
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://purl.org/goodrelations/v1#amountOfThisGood
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://purl.org/goodrelations/v1#hasUnitOfMeasurement
+* http://purl.org/goodrelations/v1#amountOfThisGood
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-### http://purl.org/goodrelations/v1#typeOfGood
+* http://purl.org/goodrelations/v1#hasUnitOfMeasurement
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|3|100.00%|
 
-## http://www.openlinksw.com/schemas/virtrdf#QuadMapATable (2)
+* http://purl.org/goodrelations/v1#typeOfGood
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|3|100.00%|
+
+### http://www.openlinksw.com/schemas/virtrdf#QuadMapATable (2)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvaAlias
+* http://www.openlinksw.com/schemas/virtrdf#qmvaAlias
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmvaTableName
+* http://www.openlinksw.com/schemas/virtrdf#qmvaTableName
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-## http://www.w3.org/2001/vcard-rdf/3.0#voice (2)
+### http://www.w3.org/2001/vcard-rdf/3.0#voice (2)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|2|100.00%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#value
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#value
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-## http://www.openlinksw.com/schemas/virtrdf#QuadMap (2)
+### http://www.openlinksw.com/schemas/virtrdf#QuadMap (2)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|2|100.00%|
-
-### http://www.openlinksw.com/schemas/virtrdf#qmGraphMap
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmSubjectMap
+* http://www.openlinksw.com/schemas/virtrdf#qmGraphMap
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmPredicateMap
+* http://www.openlinksw.com/schemas/virtrdf#qmSubjectMap
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmObjectMap
+* http://www.openlinksw.com/schemas/virtrdf#qmPredicateMap
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmTableName
+* http://www.openlinksw.com/schemas/virtrdf#qmObjectMap
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-### http://www.openlinksw.com/schemas/virtrdf#qmMatchingFlags
+* http://www.openlinksw.com/schemas/virtrdf#qmTableName
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-## http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMapATable (2)
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.openlinksw.com/schemas/virtrdf#qmMatchingFlags
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#_1
+### http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMapATable (2)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-## http://www.w3.org/2004/02/skos/core#ConceptScheme (2)
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#_1
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-### http://www.w3.org/2004/02/skos/core#hasTopConcept
+### http://www.w3.org/2004/02/skos/core#ConceptScheme (2)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|2|100.00%|
+
+* http://www.w3.org/2004/02/skos/core#hasTopConcept
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |96|1|50.00%|
 |23|1|50.00%|
 
-## http://www.w3.org/2001/vcard-rdf/3.0#work (2)
+### http://www.w3.org/2001/vcard-rdf/3.0#work (2)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|2|100.00%|
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#value
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#value
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-## http://www.w3.org/2001/vcard-rdf/3.0#internet (2)
+### http://www.w3.org/2001/vcard-rdf/3.0#internet (2)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|2|100.00%|
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#value
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-## http://www.openlinksw.com/schemas/virtrdf#array-of-string (2)
-
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#value
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|2|100.00%|
 
-## http://purl.org/goodrelations/v1#ProductOrServiceSomeInstancePlaceholder (1)
+### http://www.openlinksw.com/schemas/virtrdf#array-of-string (2)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|2|100.00%|
+
+### http://purl.org/goodrelations/v1#ProductOrServiceSomeInstancePlaceholder (1)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#subClassOf
+* http://www.w3.org/2000/01/rdf-schema#subClassOf
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-## http://purl.org/goodrelations/v1#PriceSpecification (1)
+### http://purl.org/goodrelations/v1#PriceSpecification (1)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#subClassOf
+* http://www.w3.org/2000/01/rdf-schema#subClassOf
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-## http://purl.org/goodrelations/v1#Manufacturer (1)
+### http://purl.org/goodrelations/v1#Manufacturer (1)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|1|100.00%|
-
-### http://www.w3.org/2002/07/owl#equivalentClass
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-## http://www.ebusiness-unibw.org/ontologies/eclass/5.1.4/#C_AKE112003-tax (1)
+* http://www.w3.org/2002/07/owl#equivalentClass
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|1|100.00%|
+
+### http://www.ebusiness-unibw.org/ontologies/eclass/5.1.4/#C_AKE112003-tax (1)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#seeAlso
+* http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-## http://www.ebusiness-unibw.org/ontologies/eclass/5.1.4/#C_AKJ315005-tax (1)
+### http://www.ebusiness-unibw.org/ontologies/eclass/5.1.4/#C_AKJ315005-tax (1)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-## http://purl.org/goodrelations/v1#BusinessEntity (1)
+### http://purl.org/goodrelations/v1#BusinessEntity (1)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|1|100.00%|
-
-### http://www.w3.org/2002/07/owl#equivalentClass
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+* http://www.w3.org/2002/07/owl#equivalentClass
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#seeAlso
+* http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|1|100.00%|
+
+* http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|1|100.00%|
 
-### http://www.w3.org/2002/07/owl#sameAs
+* http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|1|100.00%|
 
-### http://xmlns.com/foaf/0.1/maker
+* http://xmlns.com/foaf/0.1/maker
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://purl.org/goodrelations/v1#legalName
+* http://purl.org/goodrelations/v1#legalName
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2001/vcard-rdf/3.0#ADR
+* http://www.w3.org/2001/vcard-rdf/3.0#ADR
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://purl.org/goodrelations/v1#offers
+* http://purl.org/goodrelations/v1#offers
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |3|1|100.00%|
 
-### http://xmlns.com/foaf/0.1/homepage
+* http://xmlns.com/foaf/0.1/homepage
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://xmlns.com/foaf/0.1/logo
+* http://xmlns.com/foaf/0.1/logo
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-## http://purl.org/goodrelations/v1#ActualProductOrServicesInstance (1)
+### http://purl.org/goodrelations/v1#ActualProductOrServicesInstance (1)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#subClassOf
+* http://www.w3.org/2000/01/rdf-schema#subClassOf
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-## http://purl.org/goodrelations/v1#LocationOfSalesOrServiceProvisioning (1)
+### http://purl.org/goodrelations/v1#LocationOfSalesOrServiceProvisioning (1)
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
-
-| Cardinality  | Count   | Percentage|
-|---|---|---|
-|1|1|100.00%|
-
-### http://www.w3.org/2000/01/rdf-schema#label
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+* http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-### http://www.w3.org/2001/vcard-rdf/3.0#ADR
+* http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |1|1|100.00%|
 
-## http://www.ebusiness-unibw.org/ontologies/eclass/5.1.4/#C_AAB316003-tax (1)
+* http://www.w3.org/2001/vcard-rdf/3.0#ADR
 
-### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+| Cardinality  | Count   | Percentage|
+|---|---|---|
+|1|1|100.00%|
+
+### http://www.ebusiness-unibw.org/ontologies/eclass/5.1.4/#C_AAB316003-tax (1)
+
+* http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
 |2|1|100.00%|
 
-### http://www.w3.org/2000/01/rdf-schema#comment
+* http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
 |---|---|---|
