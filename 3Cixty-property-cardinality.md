@@ -1,4 +1,4 @@
-### Class - http://www.w3.org/2003/01/geo/wgs84_pos#Point (295142)
+### **http://www.w3.org/2003/01/geo/wgs84_pos#Point** (295142)
 
 #### http://www.w3.org/1999/02/22-rdf-syntax-ns#type
 
