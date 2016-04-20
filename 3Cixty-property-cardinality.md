@@ -8,7 +8,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#geometry
 
 | Cardinality  | Count   | Percentage|
@@ -945,7 +945,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/creator
 
 | Cardinality  | Count   | Percentage|
@@ -954,7 +954,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/itemReviewed
 
 | Cardinality  | Count   | Percentage|
@@ -963,7 +963,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/reviewBody
 
 | Cardinality  | Count   | Percentage|
@@ -1006,7 +1006,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
@@ -1015,7 +1015,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://3cixty.com/ontology#minDistanceNearestMetroStation
 
 | Cardinality  | Count   | Percentage|
@@ -1064,7 +1064,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
@@ -1073,7 +1073,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
@@ -1099,7 +1099,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/aggregateRating
 
 | Cardinality  | Count   | Percentage|
@@ -1118,7 +1118,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
@@ -1178,7 +1178,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/interactionCount
 
 | Cardinality  | Count   | Percentage|
@@ -1187,7 +1187,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/telephone
 
 | Cardinality  | Count   | Percentage|
@@ -1208,7 +1208,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2006/time#inXSDDateTime
 
 | Cardinality  | Count   | Percentage|
@@ -1252,7 +1252,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://3cixty.com/ontology#minDistanceNearestMetroStation
 
 | Cardinality  | Count   | Percentage|
@@ -1306,7 +1306,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
@@ -1348,7 +1348,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/aggregateRating
 
 | Cardinality  | Count   | Percentage|
@@ -1367,7 +1367,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
@@ -1438,7 +1438,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/telephone
 
 | Cardinality  | Count   | Percentage|
@@ -1568,7 +1568,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
@@ -1577,7 +1577,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
@@ -1600,7 +1600,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/aggregateRating
 
 | Cardinality  | Count   | Percentage|
@@ -1619,7 +1619,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
@@ -1685,7 +1685,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/interactionCount
 
 | Cardinality  | Count   | Percentage|
@@ -1736,7 +1736,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
@@ -1745,7 +1745,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://3cixty.com/ontology#minDistanceNearestMetroStation
 
 | Cardinality  | Count   | Percentage|
@@ -1784,7 +1784,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
@@ -1793,7 +1793,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
@@ -1830,7 +1830,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
@@ -1902,7 +1902,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/interactionCount
 
 | Cardinality  | Count   | Percentage|
@@ -1911,7 +1911,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://schema.org/telephone
 
 | Cardinality  | Count   | Percentage|
@@ -1932,7 +1932,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/url
 
 | Cardinality  | Count   | Percentage|
@@ -1941,7 +1941,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/name
 
 | Cardinality  | Count   | Percentage|
@@ -1950,7 +1950,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://linkedevents.org/ontology/Event (37333)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -2348,7 +2348,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/description
 
 | Cardinality  | Count   | Percentage|
@@ -2369,7 +2369,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2006/time#hasBeginning
 
 | Cardinality  | Count   | Percentage|
@@ -2378,7 +2378,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2006/time#hasEnd
 
 | Cardinality  | Count   | Percentage|
@@ -2387,7 +2387,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://purl.org/linked-data/cube#Observation (10056)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -2398,7 +2398,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://3cixty.com/ontology#origin
 
 | Cardinality  | Count   | Percentage|
@@ -2407,7 +2407,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://3cixty.com/ontology#destination
 
 | Cardinality  | Count   | Percentage|
@@ -2416,7 +2416,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://3cixty.com/ontology#travelTime
 
 | Cardinality  | Count   | Percentage|
@@ -2425,7 +2425,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.opengis.net/ont/sf#Point (10000)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -2436,7 +2436,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#geometry
 
 | Cardinality  | Count   | Percentage|
@@ -2445,7 +2445,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://data.linkedevents.org/def/location#Cell (10000)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -2456,7 +2456,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
@@ -2465,7 +2465,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.ign.fr/def/geometrie#centroid
 
 | Cardinality  | Count   | Percentage|
@@ -2474,7 +2474,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.opengis.net/ont/geosparql#sfTouches
 
 | Cardinality  | Count   | Percentage|
@@ -2496,7 +2496,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#geometry
 
 | Cardinality  | Count   | Percentage|
@@ -2505,7 +2505,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://vocab.org/transit/terms/ServiceStop (9513)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -2516,7 +2516,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://vocab.org/transit/terms/sequence
 
 | Cardinality  | Count   | Percentage|
@@ -2525,7 +2525,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://vocab.org/transit/terms/service
 
 | Cardinality  | Count   | Percentage|
@@ -2534,7 +2534,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://vocab.org/transit/terms/stop
 
 | Cardinality  | Count   | Percentage|
@@ -2543,7 +2543,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://purl.org/dc/terms/Location (4857)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -2564,7 +2564,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/streetAddress
 
 | Cardinality  | Count   | Percentage|
@@ -2573,7 +2573,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
@@ -2582,7 +2582,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/addressLocality
 
 | Cardinality  | Count   | Percentage|
@@ -2613,7 +2613,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|N/A|N/A|3.0000|3.0000|3.0000|
+|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|||3.0000|3.0000|3.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -2622,7 +2622,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
@@ -2631,7 +2631,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
@@ -2640,7 +2640,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
@@ -2649,7 +2649,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
@@ -2658,7 +2658,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://geovocab.org/geometry#geometry
 
 | Cardinality  | Count   | Percentage|
@@ -2667,7 +2667,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/geo
 
 | Cardinality  | Count   | Percentage|
@@ -2676,7 +2676,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
@@ -2685,7 +2685,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
@@ -2694,7 +2694,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
@@ -2761,7 +2761,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|N/A|N/A|3.0000|3.0000|3.0000|
+|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|||3.0000|3.0000|3.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -2770,7 +2770,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
@@ -2779,7 +2779,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
@@ -2788,7 +2788,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
@@ -2797,7 +2797,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
@@ -2806,7 +2806,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://geovocab.org/geometry#geometry
 
 | Cardinality  | Count   | Percentage|
@@ -2815,7 +2815,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/geo
 
 | Cardinality  | Count   | Percentage|
@@ -2824,7 +2824,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
@@ -2833,7 +2833,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
@@ -2842,7 +2842,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
@@ -2988,7 +2988,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -2997,7 +2997,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
@@ -3152,7 +3152,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -3161,7 +3161,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
@@ -3170,7 +3170,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
@@ -3179,7 +3179,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/issued
 
 | Cardinality  | Count   | Percentage|
@@ -3188,7 +3188,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://rdfs.org/sioc/ns#account_of
 
 | Cardinality  | Count   | Percentage|
@@ -3197,7 +3197,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://xmlns.com/foaf/0.1/Person (937)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -3208,7 +3208,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://xmlns.com/foaf/0.1/name
 
 | Cardinality  | Count   | Percentage|
@@ -3239,7 +3239,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#object
 
 | Cardinality  | Count   | Percentage|
@@ -3248,7 +3248,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
 
 | Cardinality  | Count   | Percentage|
@@ -3257,7 +3257,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
 
 | Cardinality  | Count   | Percentage|
@@ -3266,7 +3266,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://xmlns.com/foaf/spec/Agent (594)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -3277,7 +3277,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -3286,7 +3286,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/name
 
 | Cardinality  | Count   | Percentage|
@@ -3307,7 +3307,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#geometry
 
 | Cardinality  | Count   | Percentage|
@@ -3316,7 +3316,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://vocab.org/transit/terms/BusRoute (392)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -3327,7 +3327,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -3336,7 +3336,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
@@ -3345,7 +3345,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://vocab.org/transit/terms/routeService
 
 | Cardinality  | Count   | Percentage|
@@ -3354,7 +3354,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://vocab.org/transit/terms/route
 
 | Cardinality  | Count   | Percentage|
@@ -3363,7 +3363,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/ns/locn#address (188)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -3374,7 +3374,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|N/A|N/A|3.0000|3.0000|3.0000|
+|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|||3.0000|3.0000|3.0000|
 * http://purl.org/dc/terms/title
 
 | Cardinality  | Count   | Percentage|
@@ -3383,7 +3383,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/streetAddress
 
 | Cardinality  | Count   | Percentage|
@@ -3392,7 +3392,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
@@ -3401,7 +3401,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/1999/02/22-rdf-syntax-ns#Property (147)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -3412,7 +3412,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#subPropertyOf
 
 | Cardinality  | Count   | Percentage|
@@ -3432,7 +3432,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#domain
 
 | Cardinality  | Count   | Percentage|
@@ -3456,7 +3456,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
@@ -3507,7 +3507,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmfName
 
 | Cardinality  | Count   | Percentage|
@@ -3516,7 +3516,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmfShortTmpl
 
 | Cardinality  | Count   | Percentage|
@@ -4101,7 +4101,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
@@ -4120,7 +4120,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
@@ -4129,7 +4129,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/terms/description
 
 | Cardinality  | Count   | Percentage|
@@ -4204,7 +4204,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#_1
 
 | Cardinality  | Count   | Percentage|
@@ -4265,7 +4265,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -4274,7 +4274,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#domain
 
 | Cardinality  | Count   | Percentage|
@@ -4283,7 +4283,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#range
 
 | Cardinality  | Count   | Percentage|
@@ -4292,7 +4292,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
@@ -4301,7 +4301,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -4310,7 +4310,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
 
 | Cardinality  | Count   | Percentage|
@@ -4319,7 +4319,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/2000/01/rdf-schema#Class (42)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -4350,7 +4350,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -4359,7 +4359,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2002/07/owl#disjointWith
 
 | Cardinality  | Count   | Percentage|
@@ -4412,7 +4412,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -4421,7 +4421,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
@@ -4430,7 +4430,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://vocab.org/transit/terms/routeService
 
 | Cardinality  | Count   | Percentage|
@@ -4439,7 +4439,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://vocab.org/transit/terms/route
 
 | Cardinality  | Count   | Percentage|
@@ -4448,7 +4448,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://schema.org/AdministrativeArea (36)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -4459,7 +4459,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -4468,7 +4468,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
@@ -4477,7 +4477,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/terms/identifier
 
 | Cardinality  | Count   | Percentage|
@@ -4486,7 +4486,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://transport.data.gov.uk/def/naptan/Station (21)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -4497,7 +4497,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|N/A|N/A|3.0000|3.0000|3.0000|
+|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|||3.0000|3.0000|3.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -4506,7 +4506,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
@@ -4515,7 +4515,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/identifier
 
 | Cardinality  | Count   | Percentage|
@@ -4524,7 +4524,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
@@ -4533,7 +4533,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
@@ -4542,7 +4542,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessTypeTop
 
 | Cardinality  | Count   | Percentage|
@@ -4607,7 +4607,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -4616,7 +4616,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/publisher
 
 | Cardinality  | Count   | Percentage|
@@ -4625,7 +4625,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://data.linkedevents.org/def/location#businessType
 
 | Cardinality  | Count   | Percentage|
@@ -4634,7 +4634,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/01/geo/wgs84_pos#location
 
 | Cardinality  | Count   | Percentage|
@@ -4643,7 +4643,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2006/vcard/ns#hasAddress
 
 | Cardinality  | Count   | Percentage|
@@ -4652,7 +4652,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/location
 
 | Cardinality  | Count   | Percentage|
@@ -4661,7 +4661,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
@@ -4670,7 +4670,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/serviceArea
 
 | Cardinality  | Count   | Percentage|
@@ -4731,7 +4731,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|N/A|N/A|3.0000|3.0000|3.0000|
+|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|||3.0000|3.0000|3.0000|
 * http://purl.org/dc/terms/title
 
 | Cardinality  | Count   | Percentage|
@@ -4740,7 +4740,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/streetAddress
 
 | Cardinality  | Count   | Percentage|
@@ -4749,7 +4749,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/ns/locn#address
 
 | Cardinality  | Count   | Percentage|
@@ -4758,7 +4758,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/2002/07/owl#ObjectProperty (13)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -4769,7 +4769,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -4778,7 +4778,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#domain
 
 | Cardinality  | Count   | Percentage|
@@ -4787,7 +4787,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#range
 
 | Cardinality  | Count   | Percentage|
@@ -4796,7 +4796,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
@@ -4805,7 +4805,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -4814,7 +4814,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2003/06/sw-vocab-status/ns#term_status
 
 | Cardinality  | Count   | Percentage|
@@ -4823,7 +4823,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://vocab.org/transit/terms/RailRoute (10)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -4834,7 +4834,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/name
 
 | Cardinality  | Count   | Percentage|
@@ -4855,7 +4855,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/category
 
 | Cardinality  | Count   | Percentage|
@@ -4880,7 +4880,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/bestRating
 
 | Cardinality  | Count   | Percentage|
@@ -4889,7 +4889,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/ratingValue
 
 | Cardinality  | Count   | Percentage|
@@ -4898,7 +4898,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://schema.org/worstRating
 
 | Cardinality  | Count   | Percentage|
@@ -4907,7 +4907,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/2002/07/owl#Class (8)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -4928,7 +4928,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
@@ -4947,7 +4947,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2002/07/owl#disjointWith
 
 | Cardinality  | Count   | Percentage|
@@ -4966,7 +4966,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2008/05/skos#scopeNote
 
 | Cardinality  | Count   | Percentage|
@@ -4987,7 +4987,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvcAlias
 
 | Cardinality  | Count   | Percentage|
@@ -4996,7 +4996,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvcColumnName
 
 | Cardinality  | Count   | Percentage|
@@ -5005,7 +5005,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.openlinksw.com/schemas/virtrdf#QuadMapValue (8)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5016,7 +5016,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvTableName
 
 | Cardinality  | Count   | Percentage|
@@ -5025,7 +5025,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvATables
 
 | Cardinality  | Count   | Percentage|
@@ -5034,7 +5034,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvColumns
 
 | Cardinality  | Count   | Percentage|
@@ -5043,7 +5043,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvFormat
 
 | Cardinality  | Count   | Percentage|
@@ -5052,7 +5052,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvColumnsFormKey
 
 | Cardinality  | Count   | Percentage|
@@ -5061,7 +5061,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvFText
 
 | Cardinality  | Count   | Percentage|
@@ -5092,7 +5092,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#_1
 
 | Cardinality  | Count   | Percentage|
@@ -5101,7 +5101,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/2002/07/owl#inverseFunctionalProperty (4)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5112,7 +5112,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://vocab.org/transit/terms/SubwayRoute (4)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5123,7 +5123,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.openlinksw.com/schemas/virtrdf#QuadMapFText (4)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5134,7 +5134,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvftColumnName
 
 | Cardinality  | Count   | Percentage|
@@ -5143,7 +5143,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvftXmlIndex
 
 | Cardinality  | Count   | Percentage|
@@ -5194,7 +5194,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qsUserMaps
 
 | Cardinality  | Count   | Percentage|
@@ -5203,7 +5203,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qsDefaultMap
 
 | Cardinality  | Count   | Percentage|
@@ -5213,7 +5213,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321|N/A|0.0000|1.0000|1.0000|
+|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321||0.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qsMatchingFlags
 
 | Cardinality  | Count   | Percentage|
@@ -5223,7 +5223,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321|N/A|0.0000|1.0000|1.0000|
+|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321||0.0000|1.0000|1.0000|
 ### http://purl.org/goodrelations/v1#Offering (3)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5234,7 +5234,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
@@ -5243,7 +5243,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -5252,7 +5252,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
@@ -5262,7 +5262,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321|N/A|0.0000|0.0000|1.0000|
+|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321||0.0000|0.0000|1.0000|
 * http://purl.org/goodrelations/v1#availableAtOrFrom
 
 | Cardinality  | Count   | Percentage|
@@ -5271,7 +5271,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/goodrelations/v1#includes
 
 | Cardinality  | Count   | Percentage|
@@ -5281,7 +5281,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|2.0000|0.6667|1.1547|0.0000|1.1547|1.3333|0.8889|1.7321|N/A|0.0000|0.0000|2.0000|
+|0.0000|2.0000|0.6667|1.1547|0.0000|1.1547|1.3333|0.8889|1.7321||0.0000|0.0000|2.0000|
 * http://purl.org/goodrelations/v1#hasPriceSpecification
 
 | Cardinality  | Count   | Percentage|
@@ -5291,7 +5291,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321|N/A|0.0000|0.0000|1.0000|
+|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321||0.0000|0.0000|1.0000|
 * http://purl.org/goodrelations/v1#includesObject
 
 | Cardinality  | Count   | Percentage|
@@ -5300,7 +5300,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/goodrelations/v1#hasBusinessFunction
 
 | Cardinality  | Count   | Percentage|
@@ -5309,7 +5309,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://purl.org/goodrelations/v1#validFrom
 
 | Cardinality  | Count   | Percentage|
@@ -5318,7 +5318,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/goodrelations/v1#validThrough
 
 | Cardinality  | Count   | Percentage|
@@ -5327,7 +5327,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/goodrelations/v1#eligibleRegions
 
 | Cardinality  | Count   | Percentage|
@@ -5336,7 +5336,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|246.0000|246.0000|246.0000|246.0000|246.0000|0.0000|0.0000|0.0000|N/A|N/A|246.0000|246.0000|246.0000|
+|246.0000|246.0000|246.0000|246.0000|246.0000|0.0000|0.0000|0.0000|||246.0000|246.0000|246.0000|
 * http://purl.org/goodrelations/v1#eligibleCustomerTypes
 
 | Cardinality  | Count   | Percentage|
@@ -5345,7 +5345,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|N/A|N/A|3.0000|3.0000|3.0000|
+|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|||3.0000|3.0000|3.0000|
 * http://purl.org/goodrelations/v1#acceptedPaymentMethods
 
 | Cardinality  | Count   | Percentage|
@@ -5354,7 +5354,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|6.0000|6.0000|6.0000|6.0000|6.0000|0.0000|0.0000|0.0000|N/A|N/A|6.0000|6.0000|6.0000|
+|6.0000|6.0000|6.0000|6.0000|6.0000|0.0000|0.0000|0.0000|||6.0000|6.0000|6.0000|
 * http://purl.org/goodrelations/v1#availableDeliveryMethods
 
 | Cardinality  | Count   | Percentage|
@@ -5363,7 +5363,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://purl.org/goodrelations/v1#ProductOrServicesSomeInstancesPlaceholder (3)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5374,7 +5374,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -5383,7 +5383,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
@@ -5393,7 +5393,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321|N/A|0.0000|0.0000|1.0000|
+|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321||0.0000|0.0000|1.0000|
 ### http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMap (3)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5404,7 +5404,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/2002/07/owl#InverseFunctionalProperty (3)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5415,7 +5415,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#subPropertyOf
 
 | Cardinality  | Count   | Percentage|
@@ -5424,7 +5424,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/2002/07/owl#Ontology (3)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5435,7 +5435,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#version
 
 | Cardinality  | Count   | Percentage|
@@ -5445,7 +5445,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321|N/A|0.0000|0.0000|1.0000|
+|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321||0.0000|0.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -5455,7 +5455,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321|N/A|0.0000|0.0000|1.0000|
+|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321||0.0000|0.0000|1.0000|
 * http://www.w3.org/2002/07/owl#imports
 
 | Cardinality  | Count   | Percentage|
@@ -5464,7 +5464,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -5474,7 +5474,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321|N/A|0.0000|0.0000|1.0000|
+|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321||0.0000|0.0000|1.0000|
 * http://www.w3.org/2002/07/owl#versionInfo
 
 | Cardinality  | Count   | Percentage|
@@ -5484,7 +5484,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321|N/A|0.0000|1.0000|1.0000|
+|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321||0.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/created
 
 | Cardinality  | Count   | Percentage|
@@ -5494,7 +5494,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321|N/A|0.0000|1.0000|1.0000|
+|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321||0.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/description
 
 | Cardinality  | Count   | Percentage|
@@ -5504,7 +5504,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321|N/A|0.0000|1.0000|1.0000|
+|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321||0.0000|1.0000|1.0000|
 * http://purl.org/dc/elements/1.1/title
 
 | Cardinality  | Count   | Percentage|
@@ -5514,7 +5514,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321|N/A|0.0000|1.0000|1.0000|
+|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321||0.0000|1.0000|1.0000|
 * http://purl.org/vocab/vann/preferredNamespacePrefix
 
 | Cardinality  | Count   | Percentage|
@@ -5524,7 +5524,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321|N/A|0.0000|1.0000|1.0000|
+|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321||0.0000|1.0000|1.0000|
 * http://purl.org/vocab/vann/preferredNamespaceUri
 
 | Cardinality  | Count   | Percentage|
@@ -5534,7 +5534,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321|N/A|0.0000|1.0000|1.0000|
+|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321||0.0000|1.0000|1.0000|
 * http://xmlns.com/foaf/0.1/maker
 
 | Cardinality  | Count   | Percentage|
@@ -5544,7 +5544,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321|N/A|0.0000|1.0000|1.0000|
+|0.0000|1.0000|0.6667|0.8165|0.0000|0.5774|0.3333|0.2222|-1.7321||0.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#catName
 
 | Cardinality  | Count   | Percentage|
@@ -5554,7 +5554,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321|N/A|0.0000|0.0000|1.0000|
+|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321||0.0000|0.0000|1.0000|
 * http://purl.org/goodrelations/v1#BusinessEntity
 
 | Cardinality  | Count   | Percentage|
@@ -5564,7 +5564,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321|N/A|0.0000|0.0000|1.0000|
+|0.0000|1.0000|0.3333|0.5774|0.0000|0.5774|0.3333|0.2222|1.7321||0.0000|0.0000|1.0000|
 ### http://purl.org/goodrelations/v1#TypeAndQuantityNode (3)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5575,7 +5575,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -5584,7 +5584,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/goodrelations/v1#amountOfThisGood
 
 | Cardinality  | Count   | Percentage|
@@ -5593,7 +5593,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/goodrelations/v1#hasUnitOfMeasurement
 
 | Cardinality  | Count   | Percentage|
@@ -5602,7 +5602,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/goodrelations/v1#typeOfGood
 
 | Cardinality  | Count   | Percentage|
@@ -5611,7 +5611,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.openlinksw.com/schemas/virtrdf#QuadMapATable (2)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5622,7 +5622,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvaAlias
 
 | Cardinality  | Count   | Percentage|
@@ -5631,7 +5631,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmvaTableName
 
 | Cardinality  | Count   | Percentage|
@@ -5640,7 +5640,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/2001/vcard-rdf/3.0#voice (2)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5651,7 +5651,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#value
 
 | Cardinality  | Count   | Percentage|
@@ -5660,7 +5660,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.openlinksw.com/schemas/virtrdf#QuadMap (2)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5671,7 +5671,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmGraphMap
 
 | Cardinality  | Count   | Percentage|
@@ -5680,7 +5680,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmSubjectMap
 
 | Cardinality  | Count   | Percentage|
@@ -5689,7 +5689,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmPredicateMap
 
 | Cardinality  | Count   | Percentage|
@@ -5698,7 +5698,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmObjectMap
 
 | Cardinality  | Count   | Percentage|
@@ -5707,7 +5707,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmTableName
 
 | Cardinality  | Count   | Percentage|
@@ -5716,7 +5716,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.openlinksw.com/schemas/virtrdf#qmMatchingFlags
 
 | Cardinality  | Count   | Percentage|
@@ -5725,7 +5725,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.openlinksw.com/schemas/virtrdf#array-of-QuadMapATable (2)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5736,7 +5736,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#_1
 
 | Cardinality  | Count   | Percentage|
@@ -5745,7 +5745,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/2004/02/skos/core#ConceptScheme (2)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5756,7 +5756,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2004/02/skos/core#hasTopConcept
 
 | Cardinality  | Count   | Percentage|
@@ -5766,7 +5766,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|23.0000|96.0000|59.5000|69.8033|46.9894|51.6188|2664.5000|1332.2500|N/A|N/A|23.0000|59.5000|96.0000|
+|23.0000|96.0000|59.5000|69.8033|46.9894|51.6188|2664.5000|1332.2500|||23.0000|59.5000|96.0000|
 ### http://www.w3.org/2001/vcard-rdf/3.0#work (2)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5777,7 +5777,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#value
 
 | Cardinality  | Count   | Percentage|
@@ -5786,7 +5786,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.w3.org/2001/vcard-rdf/3.0#internet (2)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5797,7 +5797,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#value
 
 | Cardinality  | Count   | Percentage|
@@ -5806,7 +5806,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.openlinksw.com/schemas/virtrdf#array-of-string (2)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5817,7 +5817,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://purl.org/goodrelations/v1#ProductOrServiceSomeInstancePlaceholder (1)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5828,7 +5828,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -5837,7 +5837,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -5846,7 +5846,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#subClassOf
 
 | Cardinality  | Count   | Percentage|
@@ -5855,7 +5855,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://purl.org/goodrelations/v1#PriceSpecification (1)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5866,7 +5866,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -5875,7 +5875,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -5884,7 +5884,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#subClassOf
 
 | Cardinality  | Count   | Percentage|
@@ -5893,7 +5893,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://purl.org/goodrelations/v1#Manufacturer (1)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5904,7 +5904,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2002/07/owl#equivalentClass
 
 | Cardinality  | Count   | Percentage|
@@ -5913,7 +5913,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.ebusiness-unibw.org/ontologies/eclass/5.1.4/#C_AKE112003-tax (1)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5924,7 +5924,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -5933,7 +5933,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
@@ -5942,7 +5942,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.ebusiness-unibw.org/ontologies/eclass/5.1.4/#C_AKJ315005-tax (1)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5953,7 +5953,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -5962,7 +5962,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://purl.org/goodrelations/v1#BusinessEntity (1)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -5973,7 +5973,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2002/07/owl#equivalentClass
 
 | Cardinality  | Count   | Percentage|
@@ -5982,7 +5982,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
@@ -5991,7 +5991,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#seeAlso
 
 | Cardinality  | Count   | Percentage|
@@ -6000,7 +6000,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|N/A|N/A|3.0000|3.0000|3.0000|
+|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|||3.0000|3.0000|3.0000|
 * http://www.w3.org/2002/07/owl#sameAs
 
 | Cardinality  | Count   | Percentage|
@@ -6009,7 +6009,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://xmlns.com/foaf/0.1/maker
 
 | Cardinality  | Count   | Percentage|
@@ -6018,7 +6018,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/goodrelations/v1#legalName
 
 | Cardinality  | Count   | Percentage|
@@ -6027,7 +6027,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2001/vcard-rdf/3.0#ADR
 
 | Cardinality  | Count   | Percentage|
@@ -6036,7 +6036,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://purl.org/goodrelations/v1#offers
 
 | Cardinality  | Count   | Percentage|
@@ -6045,7 +6045,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|N/A|N/A|3.0000|3.0000|3.0000|
+|3.0000|3.0000|3.0000|3.0000|3.0000|0.0000|0.0000|0.0000|||3.0000|3.0000|3.0000|
 * http://xmlns.com/foaf/0.1/homepage
 
 | Cardinality  | Count   | Percentage|
@@ -6054,7 +6054,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://xmlns.com/foaf/0.1/logo
 
 | Cardinality  | Count   | Percentage|
@@ -6063,7 +6063,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://purl.org/goodrelations/v1#ActualProductOrServicesInstance (1)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -6074,7 +6074,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -6083,7 +6083,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -6092,7 +6092,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#subClassOf
 
 | Cardinality  | Count   | Percentage|
@@ -6101,7 +6101,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://purl.org/goodrelations/v1#LocationOfSalesOrServiceProvisioning (1)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -6112,7 +6112,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#label
 
 | Cardinality  | Count   | Percentage|
@@ -6121,7 +6121,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2000/01/rdf-schema#isDefinedBy
 
 | Cardinality  | Count   | Percentage|
@@ -6130,7 +6130,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 * http://www.w3.org/2001/vcard-rdf/3.0#ADR
 
 | Cardinality  | Count   | Percentage|
@@ -6139,7 +6139,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
 ### http://www.ebusiness-unibw.org/ontologies/eclass/5.1.4/#C_AAB316003-tax (1)
 
 * http://www.w3.org/1999/02/22-rdf-syntax-ns#type
@@ -6150,7 +6150,7 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|N/A|N/A|2.0000|2.0000|2.0000|
+|2.0000|2.0000|2.0000|2.0000|2.0000|0.0000|0.0000|0.0000|||2.0000|2.0000|2.0000|
 * http://www.w3.org/2000/01/rdf-schema#comment
 
 | Cardinality  | Count   | Percentage|
@@ -6159,4 +6159,4 @@
 
 | Min | Max | Mean | Quad.Mean | Geo.Mean | StdDev. | Variance | P.Variance | Skewness | Kurtosis | 25P | 50P | 75P | 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|N/A|N/A|1.0000|1.0000|1.0000|
+|1.0000|1.0000|1.0000|1.0000|1.0000|0.0000|0.0000|0.0000|||1.0000|1.0000|1.0000|
