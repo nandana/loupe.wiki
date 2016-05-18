@@ -1,3 +1,11 @@
+Table of Contents
+=================
+
+  * [DBpedia property analysis](#dbpeida-property-analysis)
+  * [DBpedia query log analysis](#dppedia-query-log-analysis)
+  * [DBpedia query log analysis](#dppedia-query-log-analysis)
+
+
 ## DBpeida property analysis 
 
 * Get top 10 dbp properties 
