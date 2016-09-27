@@ -11,6 +11,5 @@
 * *  Properties [Additions and removals](https://docs.google.com/spreadsheets/d/1_EwM4UANvcVq9FomG-qtrXXFpzJtTovPKRRMUtOzOcg/edit#gid=1915240462)
 
 * FOAF Ontology
-
 * *  Classes [Additions and removals](https://docs.google.com/spreadsheets/d/1LrmwtgwWCB9LrWTv0Khvbozxm0ekKPei-18lFCi805s/edit#gid=0)
 * *  Properties [Additions and removals](https://docs.google.com/spreadsheets/d/1LrmwtgwWCB9LrWTv0Khvbozxm0ekKPei-18lFCi805s/edit#gid=1969629777)
